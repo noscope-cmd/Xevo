@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <!-- Sfondo nero puro, quadrato netto -->
+  <rect x="0" y="0" width="512" height="512" fill="#000000"/>
+
+  <!-- Glow sottile bianco attorno alla X -->
+  <defs>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="6.144" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- X geometrica costruita con due rettangoli ruotati a 45/-45 deg -->
+  <g filter="url(#glow)" fill="#FFFFFF">
+    <rect x="230.5" y="98.304" width="51" height="315.392"
+          transform="rotate(45 256 256)"/>
+    <rect x="230.5" y="98.304" width="51" height="315.392"
+          transform="rotate(-45 256 256)"/>
+  </g>
+
+  <!-- Scritta XEVO sotto, sottile, tracking wide -->
+  <text x="256" y="409" text-anchor="middle"
+        font-family="Inter, Segoe UI, Arial, sans-serif"
+        font-weight="300" font-size="35"
+        letter-spacing="20" fill="#FFFFFF">XEVO</text>
+</svg>

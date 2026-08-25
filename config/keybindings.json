@@ -1,0 +1,24 @@
+{
+    "file.new":              "Ctrl+N",
+    "file.open":             "Ctrl+O",
+    "file.open_folder":      "Ctrl+K Ctrl+O",
+    "file.save":             "Ctrl+S",
+    "file.save_as":          "Ctrl+Shift+S",
+    "file.close_tab":        "Ctrl+W",
+    "file.quit":             "Ctrl+Q",
+
+    "edit.undo":             "Ctrl+Z",
+    "edit.redo":             "Ctrl+Y",
+    "edit.cut":              "Ctrl+X",
+    "edit.copy":             "Ctrl+C",
+    "edit.paste":            "Ctrl+V",
+    "edit.find":             "Ctrl+F",
+    "edit.replace":          "Ctrl+H",
+
+    "view.command_palette":  "Ctrl+Shift+P",
+    "view.toggle_sidebar":   "Ctrl+B",
+    "view.toggle_terminal":  "Ctrl+J",
+    "view.toggle_minimap":   "Ctrl+M",
+    "view.focus_mode":       "Ctrl+Alt+F",
+    "view.toggle_theme":     "Ctrl+K Ctrl+T"
+}

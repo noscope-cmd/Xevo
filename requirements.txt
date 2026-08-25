@@ -1,0 +1,4 @@
+PyQt6>=6.5.0
+Pygments>=2.15.0
+Pillow>=10.0.0
+pyinstaller>=5.13.0

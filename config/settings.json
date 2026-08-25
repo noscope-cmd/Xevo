@@ -1,0 +1,18 @@
+{
+    "theme": "xevo_noir",
+    "font_family_editor": "JetBrains Mono",
+    "font_family_ui": "Inter",
+    "font_size_editor": 14,
+    "font_size_ui": 12,
+    "tab_size": 4,
+    "use_spaces": true,
+    "show_minimap": true,
+    "show_sidebar": true,
+    "show_statusbar": true,
+    "show_terminal": false,
+    "auto_indent": true,
+    "auto_close_brackets": true,
+    "word_wrap": false,
+    "recent_files": [],
+    "recent_folders": []
+}
